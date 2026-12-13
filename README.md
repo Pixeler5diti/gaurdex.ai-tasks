@@ -8,12 +8,14 @@ Gives a plant manager three live numbers from one camera:
 
 Classical computer vision only: no trained model, no GPU. It runs at about 60 FPS on a laptop CPU, so it suits an edge device.
 
+**Demo video:** [annotated.mp4](annotated.mp4) (the system running on my footage, with the live overlay)
+
 ## Files
 
 | File | What it is |
 |---|---|
 | `belt_monitor.py` | The whole system (one script) |
-| `belt3_annotated.mp4` | The script running on my video, with the live overlay |
+| `annotated.mp4` | The script running on my video, with the live overlay |
 | `belt3_output_log.txt` | Terminal output of that run |
 | `make_test_video.py` | Optional: makes a synthetic belt video with a known answer, for testing |
 
